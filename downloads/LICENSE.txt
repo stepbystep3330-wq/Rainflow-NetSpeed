@@ -1,8 +1,8 @@
-Rainflow 雨速 · 非商业使用许可 1.0
+Rainflow-NetSpeed 雨速 · 非商业使用许可 1.0
 
 Copyright © 2027 stepbystep3330-wq
 
-本许可适用于 Rainflow 的源代码、应用程序及随附文档和图像中由权利人享有权利的部分。
+本许可适用于 Rainflow-NetSpeed 的源代码、应用程序及随附文档和图像中由权利人享有权利的部分。
 
 你可以免费下载、复制、运行、研究和修改本软件，并可免费分享原版或修改版，前提是上述行为仅用于非商业目的。分享时请保留本版权声明及完整许可文本，标明所作修改，且不得将修改版冒充官方版本。接收者同样仅可在本许可范围内使用软件。
 
@@ -10,4 +10,4 @@ Copyright © 2027 stepbystep3330-wq
 
 本许可不限制适用法律赋予你的权利。未明确授予的权利由权利人保留。在适用法律允许的范围内，本软件按现状提供，不作任何保证，权利人不对使用本软件造成的损失承担责任。
 
-商业授权咨询请通过 https://github.com/stepbystep3330-wq/Rainflow/issues 联系，勿公开敏感信息。
+商业授权咨询请通过 https://github.com/stepbystep3330-wq/Rainflow-NetSpeed/issues 联系，勿公开敏感信息。
