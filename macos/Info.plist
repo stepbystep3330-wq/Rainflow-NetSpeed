@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <plist version="1.0"><dict>
-<key>CFBundleName</key><string>Rainflow</string>
+<key>CFBundleName</key><string>Rainflow-NetSpeed</string>
 <key>CFBundleDisplayName</key><string>雨速</string>
-<key>CFBundleExecutable</key><string>Rainflow</string>
+<key>CFBundleExecutable</key><string>Rainflow-NetSpeed</string>
 <key>CFBundleIdentifier</key><string>local.rainflow.meter</string>
 <key>CFBundleVersion</key><string>7</string>
 <key>CFBundleShortVersionString</key><string>1.6</string>
